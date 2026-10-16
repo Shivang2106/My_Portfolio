@@ -1,7 +1,6 @@
 import { Github, Linkedin } from "lucide-react";
 
 function Footer({name,socials}) {
-  console.log("Shivang")
   return (
     <footer className="footer">
       <div className="container footer-inner">
