@@ -1,20 +1,20 @@
 {
-  "name": "Shivang",
+  "name": "Shivang Maurya",
   "role": "Full Stack Developer",
-  "tagline": "Building modern web experiences with React.",
+  "tagline": "Building modern web experiences with Html, CSS, JavaScript, and React.",
   "about": "I am a computer science student passionate about web development and solving real-world problems.",
   "goals": "I want to join a product team as a full stack developer and keep learning from experienced engineers.",
   "interests": ["Web development", "Open source", "Problem solving", "UI design"],
-  "profileImage": "/profile.png",
-  "email": "aarav@example.com",
+  "profileImage": "/profile.jpg",
+  "email": "shivangmaurya2106@gmail.com",
   "socials": {
     "github": "https://github.com/",
-    "linkedin": "https://linkedin.com/"
+    "linkedin": "www.linkedin.com/in/shivang-maurya-021263379"
   },
   "skills": [
     { "category": "Frontend", "items": ["HTML", "CSS", "JavaScript", "React.js"] },
-    { "category": "Backend", "items": ["Node.js", "Express.js"] },
-    { "category": "Database", "items": ["MongoDB"] },
+    { "category": "Backend", "items": ["Python","Flask"] },
+    { "category": "Database", "items": ["MYSQL"] },
     { "category": "Tools", "items": ["Git", "GitHub"] }
   ],
   "projects": [
@@ -36,9 +36,9 @@
     },
     {
       "id": 3,
-      "title": "Task Management Application",
-      "description": "An application for organizing everyday tasks.",
-      "technologies": ["React", "CSS", "JavaScript"],
+      "title": "AI College",
+      "description": "An application for give answer of both general as well as college related question.",
+      "technologies": ["HTML", "CSS", "JavaScript"],
       "github": "https://github.com/",
       "demo": "https://example.com/"
     }
@@ -46,8 +46,8 @@
   "education": [
     {
       "degree": "Bachelor of Computer Applications",
-      "college": "ABC College",
-      "year": "2026",
+      "college": "GL Bajaj Institute Of Management College",
+      "year": "2028",
       "description": "Studying programming and web development."
     }
   ]
