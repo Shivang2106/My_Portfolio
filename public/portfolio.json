@@ -20,22 +20,6 @@
   "projects": [
     {
       "id": 1,
-      "title": "Student Management System",
-      "description": "A simple application to manage student records.",
-      "technologies": ["React", "CSS", "Node.js"],
-      "github": "https://github.com/",
-      "demo": "https://example.com/"
-    },
-    {
-      "id": 2,
-      "title": "Weather Application",
-      "description": "A responsive application displaying weather information.",
-      "technologies": ["React", "CSS", "JavaScript"],
-      "github": "https://github.com/",
-      "demo": "https://example.com/"
-    },
-    {
-      "id": 3,
       "title": "AI College",
       "description": "An application for give answer of both general as well as college related question.",
       "technologies": ["HTML", "CSS", "JavaScript"],
