@@ -22,6 +22,14 @@
       "id": 1,
       "title": "AI College",
       "description": "An application for give answer of both general as well as college related question.",
+      "technologies": ["HTML", "CSS", "JavaScript","Pyhron","Flask"],
+      "github": "https://github.com/",
+      "demo": "https://example.com/"
+    },
+    {
+      "id": 2,
+      "title": "Snake Game",
+      "description": "For Enjoyment, so the the user can play and feel stress free. ",
       "technologies": ["HTML", "CSS", "JavaScript"],
       "github": "https://github.com/",
       "demo": "https://example.com/"
