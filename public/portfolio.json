@@ -19,7 +19,7 @@
   ],
   "projects": [
     {
-      "id": 2,
+      "id": 1,
       "title": "Snake Game",
       "description": "For Enjoyment, so the the user can play and feel stress free. ",
       "technologies": ["HTML", "CSS", "JavaScript"],
@@ -27,7 +27,7 @@
       "demo": "https://shivang2106.github.io/Snake-Game/"
     },
     {
-      "id": 1,
+      "id": 2,
       "title": "AI College",
       "description": "An application for give answer of both general as well as college related question.",
       "technologies": ["HTML", "CSS", "JavaScript","Pyhron","Flask"],
